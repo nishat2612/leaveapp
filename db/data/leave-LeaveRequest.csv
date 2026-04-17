@@ -1,0 +1,4 @@
+ID,employee_empId,startDate,endDate,reason,status,currentLevel
+550e8400-e29b-41d4-a716-446655440000,E001,2026-04-18,2026-04-20,Family Function,Pending,Manager
+550e8400-e29b-41d4-a716-446655440001,E002,2026-04-19,2026-04-21,Sick Leave,Pending,Admin
+550e8400-e29b-41d4-a716-446655440002,E004,2026-04-17,2026-04-18,Personal Work,Approved,HR
